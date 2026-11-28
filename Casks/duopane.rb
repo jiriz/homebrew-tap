@@ -1,6 +1,6 @@
 cask "duopane" do
-  version "26.002.171"
-  sha256 "a5e114a023106d0d58d7e189844111e0192329f1003b6a5d5cf574da26358de8"
+  version "26.002.172"
+  sha256 "bed075946b65753bff1b5c0ad466397fd795614976205efa6b5523e5ed60fc63"
 
   url "https://duopane.app/download.php?f=zip&v=#{version}"
   name "DuoPane"
