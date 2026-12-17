@@ -1,6 +1,6 @@
 cask "zcommander" do
-  version "26.002.178"
-  sha256 "1d22f12681d826ec342e0665fd733273c0f2dbe53f1c5860f5da82a77aa6bc39"
+  version "26.002.179"
+  sha256 "270c2ec90465b995fbbed77a3b2ffdd0a86398fc4140461f48cb10c9b1ffed25"
 
   url "https://duopane.app/download.php?f=zip&v=#{version}"
   name "DuoPane"
